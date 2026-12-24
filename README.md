@@ -17,7 +17,7 @@
 | 🪞 [**Reng**](https://nazabdalla44-del.github.io/projects/reng/) | Clothing stores & malls | An AI mirror: two deep-learning models find your skin, hair and eyes, tell you your color season and recolor your outfit live |
 | 📅 [**Nobe**](https://nazabdalla44-del.github.io/projects/nobe/) | Salons & clinics | "Nails and lashes on Thursday after 4" → the best free times with the right staff, plus no-show handling, customer reviews and a salon dashboard |
 | 🛍️ [**Jil**](https://nazabdalla44-del.github.io/projects/jil/) | Clothing stores | Describe the outfit you need: it finds it, checks your size, gives fit advice from reviews and builds the whole look |
-| ✂️ [**Dûrîn**](https://nazabdalla44-del.github.io/projects/durin/) | Fabric shops & tailors | Describe a dress: it drafts a printable sewing pattern for your measurements, with the cutting plan, fabric amount and sewing steps |
+| ✂️ [**Dûrîn**](https://nazabdalla44-del.github.io/projects/durin/) | Fabric shops & tailors | Describe a dress, abaya, Kurdish dress or trousers: it drafts a printable sewing pattern for your measurements, with the cutting plan, fabric amount and sewing steps |
 | 🪑 [**Mez**](https://nazabdalla44-del.github.io/projects/mez/) | Restaurants & lounges | Guests pick their exact table on real floor plans, with a restaurant dashboard |
 | 🍽️ [**Birsima**](https://nazabdalla44-del.github.io/projects/birsima/) | Food apps & delivery | Describe a craving and an in-browser language model finds dishes across 40 places |
 | ☕ [**Ask Gul**](https://nazabdalla44-del.github.io/projects/demo-cafe-menu/) | Cafés & bakeries | A menu chatbot that understands what you mean and sends the order on WhatsApp |
